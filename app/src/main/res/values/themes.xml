@@ -1,0 +1,6 @@
+<resources>
+    <!-- Thème ultra-simple pour Jetpack Compose -->
+    <style name="Theme.BlackBox" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Aucun attribut supplémentaire nécessaire -->
+    </style>
+</resources>
