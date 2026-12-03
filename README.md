@@ -59,3 +59,7 @@ Honest limits: the thresholds are fixed values and the axes assume the phone is 
 ## Author
 
 Alessandro Caldara · [alessandrocaldara.ch](https://alessandrocaldara.ch)
+
+## License
+
+All rights reserved. This code is shared for viewing only: it may not be used, copied, modified or distributed without my written permission. See [LICENSE](LICENSE).
